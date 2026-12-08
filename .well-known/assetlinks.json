@@ -1,0 +1,20 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "web",
+      "site": "https://moneystep.app"
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.moneystep.app",
+      "sha256_cert_fingerprints": [
+        "F3:A2:B8:D6:2B:48:0D:12:E5:E7:23:B3:B7:53:E4:18:22:09:36:D3:6F:5C:36:A7:F6:56:E8:2C:C6:11:C4:E8",
+        "F2:B4:EA:6A:B1:22:72:1B:A9:D5:F7:A8:6E:18:1C:1D:49:79:E7:DC:BA:F2:1D:6B:A4:3A:AA:52:57:63:50:AA"
+      ]
+    }
+  }
+]
