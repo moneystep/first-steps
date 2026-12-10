@@ -562,3 +562,24 @@ button:disabled {
   color: #fff;
   text-decoration: underline;
 }
+
+/* Smaller App Store button: same width as the first Android line */
+.download-section {
+  width: fit-content;
+  max-width: 100%;
+  align-self: center;
+}
+
+.app-store-button {
+  width: 0;
+  min-width: 100%;
+  max-width: none;
+  padding: 12px 14px;
+  gap: 10px;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.app-store-button i {
+  font-size: 1.3rem;
+}
